@@ -1,6 +1,10 @@
 {
   "name": "claude-plugin-self",
   "description": "yiliang 的个人 Claude Code skill 沉淀仓库",
+  "owner": {
+    "name": "yiliang",
+    "email": ""
+  },
   "plugins": [
     {
       "name": "claude-plugin-self",
